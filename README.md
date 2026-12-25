@@ -18,3 +18,11 @@ Exploratory and behavioral SQL analysis on **45,211 retail and corporate banking
 8. **Wealth Quartile Segmentation (`NTILE(4)`)**
 9. **Peer-Group Benchmarking (`AVG() OVER (PARTITION BY ...)`)**
 10. **Top 3 Call Duration Ranking (`DENSE_RANK()`)**
+
+## Tech Stack
+* **SQL Engine:** DuckDB
+* **Python:** `duckdb`, `pandas`
+
+## Data Source & Attribution
+* **Dataset:** [Bank Term Deposit Predictions (Kaggle)](https://kaggle.com) / [Banking Marketing Dataset (Hugging Face - Andyrasika)](https://huggingface.co/datasets/Andyrasika/banking-marketing)
+* **Original Academic Citation:** S. Moro, P. Cortez and P. Rita. *A Data-Driven Approach to Predict the Success of Bank Telemarketing.* Decision Support Systems, Elsevier, 62:22-31, June 2014.
