@@ -1,0 +1,5 @@
+*.db
+*.db.wal
+data/*.csv
+__pycache__/
+.vscode/
